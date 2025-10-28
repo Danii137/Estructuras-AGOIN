@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Vigas de Acero (CTE)",
+  "description": "Una aplicación para el predimensionado de vigas de acero biapoyadas según el Código Técnico de la Edificación (CTE) de España. Permite a los usuarios introducir variables para encontrar el perfil de acero más óptimo.",
+  "requestFramePermissions": []
+}
